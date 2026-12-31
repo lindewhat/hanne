@@ -25,12 +25,18 @@
 <p><a href="mailto:app@sitelike.dk">app@sitelike.dk</a></p>
 <p>It helps to know which iPad or iPhone you have, and what you tapped. Please do not send your designs.</p>
 </div>
+<div class="card" id="devices">
+<h3>Your designs on several devices</h3>
+<p>If you use Hanne on both an iPad and an iPhone, your designs, your notes and your highlight follow along. It happens by itself when both use the same Apple Account and iCloud is on for Hanne.</p>
+<p><strong>Mobile data:</strong> your designs are fetched and sent over Wi-Fi only, until you say yes to mobile data. Tap the gear, then <strong>Allow mobile data</strong>. Your highlight, your notes and other small things always follow along, also on a mobile network.</p>
+<p>If you tap <strong>Get</strong> on a design, that one is fetched, also on a mobile network.</p>
+</div>
 <div class="card" id="cancel">
 <h3>Cancel the yearly plan</h3>
 <ol><li>Open Hanne. If a design is open, tap <strong>Designs</strong> at the top. Then tap the gear.</li><li>Tap <strong>Cancel the plan</strong>.</li><li>Say yes in Apple’s window.</li></ol>
 <p class="note"><strong>In the 14 free days:</strong> cancel at least 24 hours before they end. Then you pay nothing.</p>
 <p>Deleting the app is not enough. If you already have, open the iPad’s own Settings, tap your name and then <strong>Subscriptions</strong>.</p>
-<p>When the plan ends, you can still read your designs and notes and see your row.</p>
+<p>When the plan ends, you can still read your designs and notes and see your highlight.</p>
 </div>
 <div class="card" id="refund">
 <h3>Get your money back</h3>
@@ -43,11 +49,20 @@
 <h3>Get your purchase back on a new iPad</h3>
 <p>If you have bought Hanne, you do not pay again.</p>
 <ol><li>Use the same Apple Account as when you bought it.</li><li>Open Hanne. If a design is open, tap <strong>Designs</strong> at the top. Then tap the gear.</li><li>Tap <strong>Restore purchase</strong>.</li></ol>
-<p>Your designs do not come with the purchase. They come along when you move everything from your old iPad to the new one, or restore the new one from a backup.</p>
+<p>Your designs do not come with the purchase. If iCloud is on for Hanne, they come by themselves. Otherwise they come along when you move everything from your old iPad to the new one, or restore the new one from a backup.</p>
 </div>
 <div class="card" id="delete">
 <h3>Delete your data</h3>
-<ul><li><strong>One design:</strong> tap the three dots by the design, then <strong>Remove design</strong>. Its notes go too. It is deleted for good the next time Hanne starts.</li><li><strong>Everything:</strong> delete the app Hanne from your iPad. Remember to cancel the plan first.</li><li><strong>A backup at Apple:</strong> you delete it in the iPad’s Settings, under iCloud.</li><li><strong>Emails to us:</strong> write to us and we delete them.</li><li><strong>If you test Hanne:</strong> write to us, and we delete what we can find from you in TestFlight. If you joined through an open link, tell us when you sent it, because we cannot see your name.</li></ul>
+<ul>
+<li><strong>One design:</strong> tap the three dots by the design. If you have it on several devices, you can choose:<ul>
+<li><strong>Remove from this iPad</strong> deletes it only here.</li>
+<li><strong>Remove from all devices</strong> deletes it on all of them and in iCloud, with its notes. This happens when Hanne has been opened again on your devices with a connection. Without a connection to iCloud it can take up to 30 days before it is deleted on your iPad.</li></ul>
+If it only says <strong>Remove design</strong>, Hanne knows of no other device that has it. If one of them has it all the same, it stays there.</li>
+<li><strong>Everything in iCloud:</strong> tap the gear, then <strong>iCloud</strong>, then <strong>Delete from iCloud</strong>. Your designs stay on your devices.</li>
+<li><strong>Everything on the iPad:</strong> delete the app Hanne. Remember to cancel the plan first. What is in iCloud stays there, so delete that first too if you want it gone.</li>
+<li><strong>If you have already deleted Hanne:</strong> get Hanne again and wait until your designs have come. Then tap <strong>Delete from iCloud</strong>, as above.</li>
+<li><strong>A backup at Apple:</strong> you delete it in the iPad’s Settings, under iCloud.</li><li><strong>Emails to us:</strong> write to us and we delete them.</li><li><strong>If you test Hanne:</strong> write to us, and we delete what we can find from you in TestFlight. If you joined through an open link, tell us when you sent it, because we cannot see your name.</li></ul>
+<p>Hanne gives your iPad a random name, such as iPad-x7k2. It stays on the iPad also when Hanne is deleted. It says nothing about you and is not sent to us.</p>
 <p>The rest of what Apple gives us does not have your name, so we cannot find you in it.</p>
 </div>
 </section>
@@ -57,16 +72,25 @@
 <div class="card">
 <h3>What Hanne keeps on your iPad</h3>
 <p>We write iPad, but all of it also applies on an iPhone.</p>
-<ul><li>Your designs, with picture, name, designer and type</li><li>Your notes, your size and the row you have reached</li><li>Your choices, such as how designs are sorted</li><li>What you have bought in Hanne</li><li>A small technical log with times, counts and errors, but never names of designs or text from them</li></ul>
-<p>All of it is on your iPad. Hanne does not send it to us or to anyone else.</p>
+<ul><li>Your designs, with picture, name, designer and type</li><li>Whether a design is in progress or finished, and whether it is a favourite</li><li>Your notes, your size and the row you have reached</li><li>A list of the words in your designs, so that search can find them</li><li>When you first opened Hanne, so that a tip can come at the right time</li><li>Your choices, such as how designs are sorted</li><li>What you have bought in Hanne</li><li>A small technical log with times, counts and errors, but never names of designs or text from them</li></ul>
+<p>Hanne does not send it to us. If iCloud is on, your designs are also in your own iCloud.</p>
+</div>
+<div class="card" id="icloud">
+<h3>iCloud</h3>
+<p>If iCloud is on for Hanne, your designs are also in your own iCloud at Apple, so they follow you on your iPad and iPhone. We cannot see them. This is what is there:</p><ul>
+<li>The design itself (the PDF), its name, designer and type</li><li>Your notes, your size, your highlight and the direction you knit</li><li>Whether a design is in progress or finished, and whether it is a favourite</li><li>When you added or changed something</li><li>The random name of each of your devices. It only shows whether it is an iPad or an iPhone</li><li>A number Hanne works out from each PDF, so that your devices recognise it</li></ul>
+<p>The language you have chosen in Hanne goes with them.</p>
+<p><strong>Do you not want this?</strong> Open the iPad’s Settings, tap your name and iCloud, and turn Hanne off. What is already in iCloud stays there until you delete it.</p>
+<p><strong>If your iPad gets another Apple Account,</strong> Hanne asks whether the designs are yours. If you say yes, they also go to the new account’s iCloud. What is in the old one stays until you delete it there. If you say no, they are hidden, but they are still on the iPad.</p>
 </div>
 <div class="card">
 <h3>Hanne reads your designs on your iPad</h3>
-<p>Name, designer, type and rows are found by Apple’s technology and Hanne itself, on the iPad. The design is not sent anywhere.</p>
+<p>Name, designer, type and rows are found by Apple’s technology and Hanne itself, on the iPad. The design is not sent anywhere to be read.</p>
 </div>
 <div class="card">
 <h3>Backup</h3>
 <p>If your iPad makes backups, your designs and notes are in them. A backup is kept at Apple or on your computer, whichever you have chosen. We cannot see it.</p>
+<p>Having your designs in iCloud is not a backup. If you remove a design from all your devices, it disappears there too.</p>
 </div>
 <div class="card">
 <h3>When you buy</h3>
@@ -116,6 +140,6 @@
 <div class="card"><dl><dt>Name</dt><dd>SiteLike ApS</dd><dt>Address</dt><dd>A. C. Meyers Vænge 13, 2450 København SV, Denmark</dd><dt>Danish business no. (CVR)</dt><dd>38474146</dd><dt>Email</dt><dd><a href="mailto:app@sitelike.dk">app@sitelike.dk</a></dd></dl><p>The use of Hanne is covered by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard terms for apps</a>.</p></div>
 </section>
 </main>
-<footer class="wide small">Last changed 26 December 2026</footer>
+<footer class="wide small">Last changed 31 December 2026</footer>
 </body>
 </html>
